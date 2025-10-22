@@ -1,0 +1,20 @@
+langchain
+langchain-groq
+faiss-cpu
+tiktoken
+langchain-community
+langchain-openai
+chromadb
+pypdf
+python-dotenv
+ipykernel
+pymupdf
+python-docx
+docx2txt
+openpyxl
+jq
+matplotlib
+
+## Embeddings
+langchain-huggingface
+sentence-transformers
